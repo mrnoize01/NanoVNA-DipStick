@@ -548,6 +548,19 @@ void dt_ui_redraw(void);
 #endif
 
 // Draw message box function
+// DipStick en espanol (la fuente de estas pantallas no tiene acentos)
+#ifdef __DT_UI__
+#define L_TOUCH_FMT   "TOCA %s *"
+#define L_UPPER_LEFT  "ARRIBA IZQ."
+#define L_LOWER_RIGHT "ABAJO DER."
+#define L_DFU_TEXT    "Modo DFU: actualizacion de firmware\nPara salir, apaga y enciende el equipo."
+#else
+#define L_TOUCH_FMT   "TOUCH %s *"
+#define L_UPPER_LEFT  "UPPER LEFT"
+#define L_LOWER_RIGHT "LOWER RIGHT"
+#define L_DFU_TEXT    "DFU: Device Firmware Update Mode\nTo exit DFU mode, please reset device yourself."
+#endif
+
 void ui_message_box(const char *header, const char *text, uint32_t delay) {
   button_t b;
   int x , y;
@@ -582,7 +595,7 @@ static void getTouchPoint(uint16_t x, uint16_t y, const char *name, int16_t *dat
   lcd_set_colors(LCD_FG_COLOR, LCD_BG_COLOR);
   lcd_clear_screen();
   lcd_blitBitmap(x, y, TOUCH_MARK_W, TOUCH_MARK_H, (const uint8_t*)touch_bitmap);
-  lcd_printf((LCD_WIDTH-FONT_STR_WIDTH(18))/2, (LCD_HEIGHT-FONT_GET_HEIGHT)/2, "TOUCH %s *", name);
+  lcd_printf((LCD_WIDTH-FONT_STR_WIDTH(18))/2, (LCD_HEIGHT-FONT_GET_HEIGHT)/2, L_TOUCH_FMT, name);
   // Wait release, and fill data
   touch_wait_release();
   data[0] = last_touch_x;
@@ -599,8 +612,8 @@ void ui_touch_cal_exec(void) {
   if (VNA_MODE(VNA_MODE_FLIP_DISPLAY)) {p1 = 2, p2 = 0;}
 #endif
   UI_LANDSCAPE(true);
-  getTouchPoint(x1, y1, "UPPER LEFT", &config._touch_cal[p1]);
-  getTouchPoint(x2, y2, "LOWER RIGHT", &config._touch_cal[p2]);
+  getTouchPoint(x1, y1, L_UPPER_LEFT, &config._touch_cal[p1]);
+  getTouchPoint(x2, y2, L_LOWER_RIGHT, &config._touch_cal[p2]);
   UI_LANDSCAPE(false);
 }
 
@@ -753,8 +766,7 @@ void ui_enter_dfu(void) {
   // leave a last message 
   UI_LANDSCAPE(true);
   lcd_clear_screen();
-  lcd_drawstring(x, y, "DFU: Device Firmware Update Mode\n"
-                       "To exit DFU mode, please reset device yourself.");
+  lcd_drawstring(x, y, L_DFU_TEXT);
   boardDFUEnter();
 }
 #endif
