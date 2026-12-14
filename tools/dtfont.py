@@ -25,6 +25,9 @@ ATK = {400: os.path.join(_ATK_DIR, 'atkinson-400.ttf'), 700: os.path.join(_ATK_D
 DEJAVU = {400: '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 700: '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'}
 EXTRA = {0x7F: ('Ω', 'dejavu'), 0x80: ('·', 'atk'), 0x81: ('−', 'atk'), 0x82: ('°', 'atk'), 0x83: ('–', 'atk'), 0x84: ('★', 'dejavu')}
 ASCII = ''.join(chr(c) for c in range(0x20, 0x7F))
+ACC = 'áéíóúñÁÉÍÓÚÑ¿¡'
+ACCS = ''.join(chr(0x85 + i) for i in range(len(ACC)))
+for i, ch in enumerate(ACC): EXTRA[0x85 + i] = (ch, 'atk')
 
 # name, weight, pixel size (CSS font-size at 1x), charset
 TITLE = ' %-.0123456789:ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
@@ -61,6 +64,7 @@ def render_font(name, weight, size, charset, rle=False, scale=1.0):
     dej = ImageFont.truetype(DEJAVU[weight], size * scale)
     asc, desc = atk.getmetrics()
     line_asc, line_desc = ImageFont.truetype(ATK[weight], size).getmetrics() if scale != 1.0 else (asc, desc)
+    if 'a' in charset or 'A' in charset: charset += ACCS
     codes = sorted(set(ord(c) for c in charset))
     first, last = codes[0], codes[-1]
     glyphs, data = [], bytearray()
