@@ -176,9 +176,9 @@ static const freq_t dt_mode_hz[3][DT_BAND_COUNT][DT_MODE_COUNT - 1] = {
 };
 
 static const char *const dt_mode_names[DT_MODE_COUNT] = {
-  "BAND", "CW", "DIGITAL", "SSB", "AM", "FM"
+  "BANDA", "CW", "DIGITAL", "SSB", "AM", "FM"
 };
-static const char *const dt_itu_names[4] = { "Region 2", "Region 1", "Region 2", "Region 3" };
+static const char *const dt_itu_names[4] = { "Regi\210n 2", "Regi\210n 1", "Regi\210n 2", "Regi\210n 3" };
 
 const char *dt_mode_name(int mode) {
   if (mode < 0 || mode >= DT_MODE_COUNT) return dt_mode_names[DT_MODE_BAND];
