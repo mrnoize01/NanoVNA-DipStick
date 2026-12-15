@@ -47,6 +47,8 @@ En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documento
 - Instalada y arrancando en un NanoVNA-H4 real; las mediciones se han verificado en simulador.
 
 ## Licencia y créditos
+<img src="doc/petetito.png" alt="Petetito" width="160">
+
 **Traducción y mejoras realizadas por CA5EHC.**
 
 Sigue en TikTok a [@yosoypetetito](https://www.tiktok.com/@yosoypetetito) y [@CA5EHC](https://www.tiktok.com/@CA5EHC).
@@ -108,6 +110,8 @@ En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documento
 - Verificada en simulador, aún sin probar en un NanoVNA-H real.
 
 ## Licencia y créditos
+<img src="doc/petetito.png" alt="Petetito" width="160">
+
 **Traducción y mejoras realizadas por CA5EHC.**
 
 Sigue en TikTok a [@yosoypetetito](https://www.tiktok.com/@yosoypetetito) y [@CA5EHC](https://www.tiktok.com/@CA5EHC).
