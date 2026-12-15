@@ -7,7 +7,7 @@ https://github.com/HamRadioDude/NanoVNA-DipStick
 ## Descárgame acá
 
 - **[Descargar actualizador NanoVNA-H4 (4")](https://github.com/user-attachments/files/36355295/ActualizadorNanoVNA-H4.zip)**
-- **[Descargar actualizador NanoVNA-H (2,8")](https://github.com/user-attachments/files/36355381/ActualizadorNanoVNA-H.zip)** (versión de prueba)
+- **[Descargar actualizador NanoVNA-H (2,8")](https://github.com/user-attachments/files/36355381/ActualizadorNanoVNA-H.zip)**
 
 ## Mejoras
 - Interfaz de DipStick en español, con nuevos colores.
@@ -102,7 +102,7 @@ En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documento
 
 ## Importante
 - Solo para NanoVNA-H (2,8"). No usar en el H4.
-- Versión de prueba: verificada en simulador, aún sin probar en un NanoVNA-H real.
+- Verificada en simulador, aún sin probar en un NanoVNA-H real.
 
 ## Licencia y créditos
 **Traducción y mejoras realizadas por CA5EHC.**
