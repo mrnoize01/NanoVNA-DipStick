@@ -19,6 +19,10 @@ https://github.com/HamRadioDude/NanoVNA-DipStick
 
 [Ver todas las capturas del H4](doc/CAPTURAS-H4.md)
 
+## Manuales
+- [Manual de actualización](doc/Manual-actualizar-NanoVNA-H4.pdf)
+- [Manual de pantallas](doc/Manual-pantallas-NanoVNA-H4.pdf)
+
 ## Cómo actualizar
 1. Descarga `ActualizadorNanoVNA-H4.zip` desde Releases y descomprímelo.
 2. Apaga el nano, mantén presionado el selector y enciéndelo (modo DFU). Conéctalo por USB.
@@ -39,6 +43,8 @@ En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documento
 - Instalada y arrancando en un NanoVNA-H4 real; las mediciones se han verificado en simulador.
 
 ## Licencia y créditos
+**Traducción y mejoras realizadas por CA5EHC.**
+
 Software libre bajo GPL v3. Basado en DipStick, en NanoVNA-D de DiSlord y en el NanoVNA de edy555.
 
 ---
@@ -70,6 +76,9 @@ https://github.com/HamRadioDude/NanoVNA-DipStick
 - Grabación del firmware y restauración del respaldo.
 - Comprobación de modelo antes de grabar.
 
+## Manuales
+- [Manual de actualización](doc/Manual-actualizar-NanoVNA-H.pdf)
+
 ## Cómo actualizar
 1. Descarga `ActualizadorNanoVNA-H.zip` desde Releases y descomprímelo.
 2. Apaga el nano, mantén presionado el selector y enciéndelo (modo DFU). Conéctalo por USB.
@@ -89,4 +98,6 @@ En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documento
 - Versión de prueba: verificada en simulador, aún sin probar en un NanoVNA-H real.
 
 ## Licencia y créditos
+**Traducción y mejoras realizadas por CA5EHC.**
+
 Software libre bajo GPL v3. Basado en DipStick, en NanoVNA-D de DiSlord y en el NanoVNA de edy555.
