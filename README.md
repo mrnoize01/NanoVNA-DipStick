@@ -7,7 +7,6 @@ https://github.com/HamRadioDude/NanoVNA-DipStick
 ## Descárgame acá
 
 - **[Descargar actualizador NanoVNA-H4 (4")](https://github.com/user-attachments/files/36355295/ActualizadorNanoVNA-H4.zip)**
-- **[Descargar actualizador NanoVNA-H (2,8")](https://github.com/user-attachments/files/36355381/ActualizadorNanoVNA-H.zip)**
 
 ## Mejoras
 - Interfaz de DipStick en español, con nuevos colores.
@@ -61,6 +60,10 @@ Rev. 3 · 14/dic/2026
 
 Versión modificada de DipStick Lite, de Dude Tested y amigos:
 https://github.com/HamRadioDude/NanoVNA-DipStick
+
+## Descárgame acá
+
+- **[Descargar actualizador NanoVNA-H (2,8")](https://github.com/user-attachments/files/36355381/ActualizadorNanoVNA-H.zip)**
 
 ## Mejoras
 - Interfaz de DipStick en español, con acentos.
