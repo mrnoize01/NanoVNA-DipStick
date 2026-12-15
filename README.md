@@ -55,7 +55,7 @@ Sigue en TikTok a [@yosoypetetito](https://www.tiktok.com/@yosoypetetito) y [@CA
 
 Software libre bajo GPL v3. Basado en DipStick y en NanoVNA-D de DiSlord. edy555: desarrollo del código base del NanoVNA.
 
-Creador de DipStick: [W9FFF en QRZ](https://www.qrz.com/db/W9FFF) · [hamradiodude.com](https://hamradiodude.com/)
+Creador de DipStick: [W9FFF en QRZ](https://www.qrz.com/db/W9FFF) · [hamradiodude.com](https://hamradiodude.com/) · [GitHub HamRadioDude](https://github.com/HamRadioDude)
 
 ---
 
@@ -120,4 +120,4 @@ Sigue en TikTok a [@yosoypetetito](https://www.tiktok.com/@yosoypetetito) y [@CA
 
 Software libre bajo GPL v3. Basado en DipStick y en NanoVNA-D de DiSlord. edy555: desarrollo del código base del NanoVNA.
 
-Creador de DipStick: [W9FFF en QRZ](https://www.qrz.com/db/W9FFF) · [hamradiodude.com](https://hamradiodude.com/)
+Creador de DipStick: [W9FFF en QRZ](https://www.qrz.com/db/W9FFF) · [hamradiodude.com](https://hamradiodude.com/) · [GitHub HamRadioDude](https://github.com/HamRadioDude)
