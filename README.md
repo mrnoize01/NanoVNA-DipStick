@@ -1,3 +1,42 @@
+# DipStick en español para NanoVNA-H4 (4")
+Rev. 3 · 14/dic/2026
+
+Versión modificada de DipStick, de Dude Tested y amigos:
+https://github.com/HamRadioDude/NanoVNA-DipStick
+
+## Mejoras
+- Interfaz de DipStick en español, con nuevos colores.
+- Semáforo de ROE: verde hasta 1,3 (BUENA), amarillo hasta 2,0 (REVISAR) y rojo sobre 2,0 (AJUSTAR).
+- Aviso SIN CAL en vez de calificar una ROE sin calibración.
+- Buscar resonancia, con R y X y su explicación.
+- Detalle multibanda: antena corta o larga, ROE, Z y X por banda, con glosario.
+- Ajuste de duplexor UHF y VHF.
+- Estado del equipo al terminar la calibración.
+
+## Cómo actualizar
+1. Descarga `ActualizadorNanoVNA-H4.zip` desde Releases y descomprímelo.
+2. Apaga el nano, mantén presionado el selector y enciéndelo (modo DFU). Conéctalo por USB.
+3. Abre `ActualizadorNanoVNA-H4.exe`.
+4. Solo la primera vez: **Instalar controlador USB**.
+5. Pulsa **1. Detectar equipo**.
+6. Pulsa **2. Sacar respaldo** y guarda una copia.
+7. Pulsa **3. Grabar actualización** y no desconectes.
+8. Al terminar, apaga y enciende el equipo.
+9. Calibra antes de medir.
+
+## Si algo sale mal
+En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documentos\Respaldos NanoVNA`.
+
+## Importante
+- Solo para NanoVNA-H4 (4"). No usar en el H.
+- Instalar sobre el firmware original borra la calibración de fábrica: saca el respaldo antes.
+- Instalada y arrancando en un NanoVNA-H4 real; las mediciones se han verificado en simulador.
+
+## Licencia y créditos
+Software libre bajo GPL v3. Basado en DipStick, en NanoVNA-D de DiSlord y en el NanoVNA de edy555.
+
+---
+
 # DipStick Lite en español para NanoVNA-H (2,8")
 Rev. 3 · 14/dic/2026
 
