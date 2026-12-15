@@ -28,6 +28,10 @@ enum {
   DT_SCR_CABLE,        // cable length, loss and far end
   DT_SCR_HELP,         // help text for a screen (note), paragraphs split by '\n'
   DT_SCR_COAXT,        // Coax Test: length, open, short, Z0 and VF
+  DT_SCR_DUPLEX,       // duplexer: S21 between PORT 1 and PORT 2
+  DT_SCR_RES,          // buscar resonancia
+  DT_SCR_MBD,          // multibanda: detalle R, X por banda
+  DT_SCR_GLOS,         // glosario de ROE, Z, R, X
 };
 
 enum { DT_CHART_SWR = 0, DT_CHART_SMITH, DT_CHART_RX, DT_CHART_COUNT };
@@ -134,6 +138,7 @@ typedef struct {
   // calibration
   uint8_t cal_step;            // 0 open, 1 short, 2 load
   uint8_t cal_done_mask;       // bit per finished step
+  uint16_t ver;        // verificacion de la calibracion: ROE x 100 de la carga (0 = sin verificar)
   uint8_t cal_save_bad;        // the calibration did not read back from flash
   uint8_t cal_warn;            // 0 none, else what the part reads like: 1 open, 2 short, 3 load; 4 the OPEN step was a load
   uint8_t cal_busy;            // measuring now
