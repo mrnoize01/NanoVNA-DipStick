@@ -45,6 +45,8 @@ En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documento
 ## Licencia y créditos
 **Traducción y mejoras realizadas por CA5EHC.**
 
+Sigue en TikTok a [@yosoypetetito](https://www.tiktok.com/@yosoypetetito) y [@CA5EHC](https://www.tiktok.com/@CA5EHC).
+
 Software libre bajo GPL v3. Basado en DipStick, en NanoVNA-D de DiSlord y en el NanoVNA de edy555.
 
 ---
@@ -99,5 +101,7 @@ En modo DFU, pulsa **Restaurar un respaldo...** y elige el archivo de `Documento
 
 ## Licencia y créditos
 **Traducción y mejoras realizadas por CA5EHC.**
+
+Sigue en TikTok a [@yosoypetetito](https://www.tiktok.com/@yosoypetetito) y [@CA5EHC](https://www.tiktok.com/@CA5EHC).
 
 Software libre bajo GPL v3. Basado en DipStick, en NanoVNA-D de DiSlord y en el NanoVNA de edy555.
