@@ -13,6 +13,12 @@ https://github.com/HamRadioDude/NanoVNA-DipStick
 - Ajuste de duplexor UHF y VHF.
 - Estado del equipo al terminar la calibración.
 
+## Capturas
+
+<img src="doc/h4-01.png" width="180"> <img src="doc/h4-11.png" width="180"> <img src="doc/h4-24.png" width="180"> <img src="doc/h4-71.png" width="180">
+
+[Ver todas las capturas del H4](doc/CAPTURAS-H4.md)
+
 ## Cómo actualizar
 1. Descarga `ActualizadorNanoVNA-H4.zip` desde Releases y descomprímelo.
 2. Apaga el nano, mantén presionado el selector y enciéndelo (modo DFU). Conéctalo por USB.
@@ -51,6 +57,12 @@ https://github.com/HamRadioDude/NanoVNA-DipStick
 - Aviso SIN CAL en vez de calificar una ROE sin calibración.
 - Resumen HF con dos decimales en la ROE.
 - Corregido el recorte de las mayúsculas acentuadas.
+
+## Capturas
+
+<img src="doc/h-01.png" width="180"> <img src="doc/h-07.png" width="180"> <img src="doc/h-16.png" width="180"> <img src="doc/h-20.png" width="180">
+
+[Ver todas las capturas del H](doc/CAPTURAS-H.md)
 
 ## Actualizador para Windows
 - Instalación del controlador USB (Zadig).
